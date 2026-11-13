@@ -33,6 +33,7 @@ The final CV is `public/cv/ansh-goyal-cv.pdf`. Mobile hides the desktop navigati
 4. Set `NEXT_PUBLIC_ALLOW_INDEXING=true` when ready for search engines.
 5. Deploy, then check mobile layout, project links, media, CV download, and contact links on the public URL.
 
-Without a configured production URL and indexing enabled, search metadata remains noindex. Future GitHub updates can automatically redeploy through Vercel's Git integration.
+The default production URL is https://ansh-portfolio-blond.vercel.app. Vercel production deployments allow indexing by default; preview deployments stay noindex. NEXT_PUBLIC_ALLOW_INDEXING=false disables indexing explicitly. Future GitHub updates can automatically redeploy through Vercel's Git integration.
 
 Local dependencies, build output, browser profiles, environment files, and archived originals are excluded through `.gitignore`. Use the lockfile for reproducible installs.
+
