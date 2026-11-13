@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Sample drone light-show formation</title>
+  <desc id="desc">An editorial sample illustration of drones arranged in a coordinated night formation.</desc>
+  <rect width="1200" height="750" fill="#101820"/>
+  <g fill="none" stroke="#42566a" stroke-width="2" opacity=".55">
+    <path d="M90 610H1110M130 150v470M1070 150v470"/>
+    <ellipse cx="600" cy="380" rx="390" ry="210"/>
+    <ellipse cx="600" cy="380" rx="245" ry="130"/>
+  </g>
+  <g fill="#b9cce0">
+    <circle cx="600" cy="185" r="12"/>
+    <circle cx="430" cy="275" r="12"/>
+    <circle cx="770" cy="275" r="12"/>
+    <circle cx="350" cy="455" r="12"/>
+    <circle cx="600" cy="505" r="12"/>
+    <circle cx="850" cy="455" r="12"/>
+  </g>
+  <g stroke="#a6bcd3" stroke-width="3" opacity=".8">
+    <path d="M600 185 430 275 350 455 600 505 850 455 770 275Z"/>
+    <path d="M430 275 770 275M350 455 850 455M600 185v320"/>
+  </g>
+  <g fill="#a6bcd3" font-family="monospace" font-size="18" letter-spacing="4">
+    <text x="90" y="95">PROJECT LIGHT SHOW / SAMPLE STUDY</text>
+    <text x="90" y="680">COORDINATED FORMATION / NOT FLIGHT EVIDENCE</text>
+  </g>
+</svg>

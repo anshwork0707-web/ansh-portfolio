@@ -11,7 +11,13 @@ const eslintConfig = defineConfig([
     ".next/**",
     "out/**",
     "build/**",
+    "dist/**",
+    "node_modules/**",
+    "**/node_modules/**",
+    "coca-cola-3d/**",
     "next-env.d.ts",
+    "archive/**",
+    ".chrome-debug-profile/**",
   ]),
 ]);
 
