@@ -24,13 +24,13 @@ export function SelectedProjects() {
                 <div className="featured-gallery-caption">
 
                   <h3>{project.title}<Arrow /></h3>
-                  <p>{project.description}</p><span className="study-action">Explore project ↗</span>
+                  <p>{project.description}</p><span className="study-action">Explore project <Arrow /></span>
                 </div>
               </Link>
             </div>
           ))}
         </div>
-        {homepageStudies.length > 0 && <div className="systems-studies"><div className="systems-studies-heading"><h3>Further explorations</h3><p>More projects and concept studies.</p></div><ExplorationDeck items={homepageStudies} /><div className="systems-study-grid desktop-explorations">{homepageStudies.map((project, index) => <Reveal key={project.slug}><ProjectFeature project={project} index={featured.length + index} compact /></Reveal>)}</div></div>}
+        {homepageStudies.length > 0 && <div className="systems-studies"><div className="systems-studies-heading"><h3>Further explorations</h3><p>More projects and concept studies.</p></div><ExplorationDeck items={homepageStudies} /><div className="systems-study-grid desktop-explorations">{homepageStudies.map((project, index) => <Reveal key={project.slug}><ProjectFeature project={project} index={3 + index} compact /></Reveal>)}</div></div>}
         <div className="systems-index-link"><Link className="text-link" href="/projects">Explore all projects<Arrow /></Link></div>
       </div>
     </section>

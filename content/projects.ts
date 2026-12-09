@@ -71,7 +71,7 @@ export const projects: readonly Project[] = [
   {
     "id": "land-rover",
     "slug": "land-rover",
-    "title": "Land Rover",
+    "title": "Agricultural Rover",
     "category": "Agricultural robotics",
     "publicationStatus": "published",
     "description": "I built a rover to check soil nutrients, moisture and plant condition as it moves through a farm.",
@@ -128,57 +128,174 @@ export const projects: readonly Project[] = [
     }
   },
   {
-    "id": "aeris",
-    "slug": "aeris",
-    "title": "AERIS",
-    "category": "Disaster management · In development",
-    "publicationStatus": "published",
-    "description": "I’m developing AERIS, a disaster-management project that brings software and hardware together.",
-    "visualMode": "software",
-    "featured": true,
-    "featuredOrder": 3,
-    "image": {
-      "src": "/images/projects/aeris/1.webp",
-      "alt": "AERIS software screenshot 1",
-      "width": 1390,
-      "height": 796
-    },
-    "gallery": [
-      {
-        "src": "/images/projects/aeris/2.webp",
-        "alt": "AERIS software screenshot 2",
-        "width": 1442,
-        "height": 792
-      },
-      {
-        "src": "/images/projects/aeris/3.webp",
-        "alt": "AERIS software screenshot 3",
-        "width": 1306,
-        "height": 900
-      },
-      {
-        "src": "/images/projects/aeris/4.webp",
-        "alt": "AERIS software screenshot 4",
-        "width": 1347,
-        "height": 645
-      }
-    ],
-    "videos": [],
-    "technologies": [
-      "Software",
-      "Hardware integration"
-    ],
-    "year": null,
-    "role": null,
-    "github": null,
-    "liveDemo": null,
-    "caseStudy": {
-      "overview": "AERIS is an ongoing build. The screenshots show the software side of the project and how we present its disaster-management capabilities.",
-      "approach": "My current focus is bringing the software and hardware together as one system.",
-      "challenge": null,
-      "outcome": null
-    }
+  "id": "ganpati-steel",
+  "slug": "ganpati-steel",
+  "title": "Ganpati Steel",
+  "category": "Industrial website",
+  "description": "Explore steel sheets, coils and sections by product type, then estimate material weight before requesting a quote.",
+  "technologies": [
+    "Python",
+    "JavaScript",
+    "CSS"
+  ],
+  "publicationStatus": "published",
+  "visualMode": "software",
+  "featured": true,
+  "featuredOrder": 3,
+  "year": null,
+  "role": null,
+  "github": null,
+  "liveDemo": null,
+  "image": {
+    "src": "/images/projects/ganpati-steel/view-1.webp",
+    "alt": "Ganpati Steel — Homepage",
+    "caption": "Homepage",
+    "width": 1440,
+    "height": 900
   },
+  "gallery": [
+    {
+      "src": "/images/projects/ganpati-steel/view-2.webp",
+      "alt": "Ganpati Steel — Product catalogue",
+      "caption": "Product catalogue",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/ganpati-steel/view-3.webp",
+      "alt": "Ganpati Steel — Steel weight calculator",
+      "caption": "Steel weight calculator",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/ganpati-steel/view-4.webp",
+      "alt": "Ganpati Steel — Company profile",
+      "caption": "Company profile",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "caseStudy": {
+    "overview": "The catalogue connects product specifications, a steel weight calculator and the quotation workflow.",
+    "approach": null,
+    "outcome": null,
+    "challenge": null
+  }
+},
+  {
+  "id": "asterune",
+  "slug": "asterune",
+  "videos": [{ "src": "/images/projects/asterune/demo.webm", "title": "Lyric playback and scene controls", "poster": "/images/projects/asterune/view-1.webp" }],
+  "title": "Asterune",
+  "category": "Music software",
+  "description": "A desktop lyric visualiser for timing words to music and shaping how they move on screen.",
+  "technologies": [
+    "JavaScript",
+    "Python",
+    "Canvas"
+  ],
+  "publicationStatus": "published",
+  "visualMode": "software",
+  "featured": true,
+  "featuredOrder": 4,
+  "year": null,
+  "role": null,
+  "github": null,
+  "liveDemo": null,
+  "image": {
+    "src": "/images/projects/asterune/view-1.webp",
+    "alt": "Asterune — Playback workspace",
+    "caption": "Playback workspace",
+    "width": 1440,
+    "height": 900
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/asterune/view-2.webp",
+      "alt": "Asterune — Lyric timing tools",
+      "caption": "Lyric timing tools",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/asterune/view-3.webp",
+      "alt": "Asterune — Visual controls",
+      "caption": "Visual controls",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/asterune/view-4.webp",
+      "alt": "Asterune — Scene controls",
+      "caption": "Scene controls",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "caseStudy": {
+    "overview": "Asterune combines audio playback, editable lyric timing and visual scenes. Enhanced LRC files supply word timestamps, while tap timing supports manual corrections.",
+    "approach": null,
+    "outcome": null,
+    "challenge": null
+  }
+},
+  {
+  "id": "aeris",
+  "slug": "aeris",
+  "title": "AERIS",
+  "category": "Disaster management · In development",
+  "description": "An environmental intelligence prototype that traces a hazard report from its first observation to human review.",
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Python"
+  ],
+  "publicationStatus": "published",
+  "visualMode": "software",
+  "featured": true,
+  "featuredOrder": 5,
+  "year": null,
+  "role": null,
+  "github": null,
+  "liveDemo": null,
+  "image": {
+    "src": "/images/projects/aeris/view-1.webp",
+    "alt": "AERIS — Environmental intelligence homepage",
+    "caption": "Environmental intelligence homepage",
+    "width": 1440,
+    "height": 900
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/aeris/view-2.webp",
+      "alt": "AERIS — Evidence workflow",
+      "caption": "Evidence workflow",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/aeris/view-3.webp",
+      "alt": "AERIS — Software and proposed hardware",
+      "caption": "Software and proposed hardware",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/aeris/view-4.webp",
+      "alt": "AERIS — Proposed aerial roles",
+      "caption": "Proposed aerial roles",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "caseStudy": {
+    "overview": "The software connects observations, rule-based incident verification and simulated response workflows. Physical sensing and aerial integration are planned stages.",
+    "approach": null,
+    "outcome": null,
+    "challenge": null
+  }
+},
   {
     "id": "robotic-arm",
     "slug": "robotic-arm",
@@ -271,6 +388,62 @@ export const projects: readonly Project[] = [
     "challenge": "Animal photographs vary in lighting, background and viewpoint. Closely related breeds can also have similar visual features, making image classification challenging.",
     "approach": "I used PyTorch and ResNet for breed classification, with Albumentations for image augmentation. The model connects to a web application so users can access the classification workflow through an interface. Flask, ONNX and CUDA are part of the project stack.",
     "outcome": null
+  }
+},
+  {
+  "id": "puc-management",
+  "slug": "puc-management",
+  "title": "PUC Management System",
+  "category": "Business software",
+  "description": "An offline workspace for recording PUC entries, reconciling fees and reviewing a centre’s ledger.",
+  "technologies": [
+    "Electron",
+    "Next.js",
+    "Prisma",
+    "SQLite"
+  ],
+  "publicationStatus": "published",
+  "visualMode": "software",
+  "featured": false,
+  "year": null,
+  "role": null,
+  "github": null,
+  "liveDemo": null,
+  "image": {
+    "src": "/images/projects/puc-management/view-1.webp",
+    "alt": "PUC Management System — Centre dashboard",
+    "caption": "Centre dashboard",
+    "width": 1440,
+    "height": 900
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/puc-management/view-2.webp",
+      "alt": "PUC Management System — New entry form",
+      "caption": "New entry form",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/puc-management/view-3.webp",
+      "alt": "PUC Management System — Ledger",
+      "caption": "Ledger",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/puc-management/view-4.webp",
+      "alt": "PUC Management System — Reports",
+      "caption": "Reports",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "caseStudy": {
+    "overview": "A local database keeps entries, recharge records and reports together on one computer. The screenshots show a separate demonstration workspace.",
+    "approach": null,
+    "outcome": null,
+    "challenge": null
   }
 },
   {
@@ -390,6 +563,64 @@ export const projects: readonly Project[] = [
       limitations: "No hardware bill, radio measurements, firmware or field test is claimed.",
     },
   },
+  {
+  "id": "coca-cola-3d",
+  "slug": "coca-cola-3d",
+  "videos": [{ "src": "/images/projects/coca-cola-3d/demo.webm", "title": "Scrolling through the 3D product story", "poster": "/images/projects/coca-cola-3d/view-1.webp" }],
+  "title": "Coca-Cola 3D",
+  "category": "Interactive web concept",
+  "description": "A scroll-driven product study exploring how a 3D can, typography and colour can move together.",
+  "technologies": [
+    "React",
+    "Three.js",
+    "GSAP",
+    "TypeScript"
+  ],
+  "publicationStatus": "published",
+  "visualMode": "software",
+  "featured": false,
+  "year": null,
+  "role": null,
+  "github": null,
+  "liveDemo": null,
+  "image": {
+    "src": "/images/projects/coca-cola-3d/view-1.webp",
+    "alt": "Coca-Cola 3D — Opening scene",
+    "caption": "Opening scene",
+    "width": 1440,
+    "height": 900
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/coca-cola-3d/view-2.webp",
+      "alt": "Coca-Cola 3D — Product story",
+      "caption": "Product story",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/coca-cola-3d/view-3.webp",
+      "alt": "Coca-Cola 3D — Midway through the scroll",
+      "caption": "Midway through the scroll",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/coca-cola-3d/view-4.webp",
+      "alt": "Coca-Cola 3D — Closing product sequence",
+      "caption": "Closing product sequence",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "caseStudy": {
+    "overview": "An independent visual concept combining a product scene with scroll-linked transitions and editorial sections.",
+    "approach": null,
+    "outcome": null,
+    "challenge": null
+  }
+},
+
 ];
 
 export const visibleProjects = projects.filter((project) => project.publicationStatus !== "draft");
