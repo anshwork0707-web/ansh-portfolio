@@ -36,7 +36,7 @@ export function SiteHeader() {
       <Link className="wordmark" href="/#introduction" aria-label="Ansh — back to introduction" onClick={() => setOpen(false)}><span className="ag-mark" aria-hidden="true">AG</span><span>ANSH</span><span className="wordmark-suffix">/ ENGINEERING</span></Link>
       <button className="menu-toggle" type="button" aria-expanded={open} aria-controls="primary-navigation" onClick={() => setOpen(!open)}>{open ? "Close" : "Menu"}</button>
       <nav id="primary-navigation" className={open ? "navigation-open" : ""} aria-label="Primary navigation" onKeyDown={(event) => { if (event.key === "Escape") { setOpen(false); document.querySelector<HTMLButtonElement>(".menu-toggle")?.focus(); } }}>
-        <ul className="navigation-list">{navigation.map((item) => <li key={item.href}><Link className="nav-link" href={item.href} aria-current={pathname === "/" && active === item.section ? "location" : undefined} onClick={() => setOpen(false)}>{item.label}</Link></li>)}<li><Link className="nav-link nav-cv" href="/cv" onClick={() => setOpen(false)}>CV ↗</Link></li></ul>
+        <ul className="navigation-list">{navigation.map((item) => <li key={item.href}><Link className="nav-link" href={item.href} aria-current={pathname === item.href ? "page" : pathname === "/" && item.section && active === item.section ? "location" : undefined} onClick={() => setOpen(false)}>{item.label}</Link></li>)}<li><Link className="nav-link nav-cv" href="/cv" onClick={() => setOpen(false)}>CV ↗</Link></li></ul>
       </nav>
     </div>
   </header>;
