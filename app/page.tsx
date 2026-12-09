@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { siteUrl } from "@/content/site";
 import { FlightLab } from "@/components/sections/flight-lab";
 import { Hero } from "@/components/sections/hero";
@@ -22,6 +23,7 @@ export default function HomePage() {
     <ExperienceSection />
     <AboutSection />
     <ResumeSection />
+    <div className="shell"><Link className="button button-secondary" href="/services">Explore my website development services ↗</Link></div>
     <ContactSection />
   </>;
 }
