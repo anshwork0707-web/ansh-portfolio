@@ -58,23 +58,9 @@ export function CinematicMotion() {
       button.style.translate = `${(event.clientX - bounds.left - bounds.width / 2) * .1}px ${(event.clientY - bounds.top - bounds.height / 2) * .12}px`;
     };
     const leaveButton = (event: PointerEvent) => (event.currentTarget as HTMLElement).style.removeProperty("translate");
-    const cards = Array.from(document.querySelectorAll<HTMLElement>(".featured-gallery-card"));
     const updateHeader = () => {
       scrollFrame = 0;
       if (header) header.dataset.scrolled = String(scrollY > 32);
-      if (!routeMotion.matches) return;
-      const height = innerHeight;
-      const positions = cards.map(card => card.parentElement!.getBoundingClientRect().top);
-      const clamp = (value: number) => Math.max(0, Math.min(1, value));
-      cards.forEach((card, index) => {
-        const top = positions[index];
-        if (top > height + 80) return;
-        const arrival = clamp((top - height * .16) / (height * .84));
-        const overlap = clamp(1 - ((positions[index + 1] ?? height * 2) - height * .12) / (height * .67));
-        card.style.setProperty("--arrival", (arrival * 48).toFixed(2) + "px");
-        card.style.setProperty("--depth", (1 - arrival * .055 - overlap * .06).toFixed(4));
-        card.style.setProperty("--zoom", (1 + arrival * .08).toFixed(4));
-      });
     };
     const onScroll = () => { if (!scrollFrame) scrollFrame = requestAnimationFrame(updateHeader); };
     hero?.addEventListener("pointermove", moveHero, { passive: true });

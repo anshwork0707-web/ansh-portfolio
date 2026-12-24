@@ -98,29 +98,58 @@ export function ExperienceStory({ items }: { items: readonly Experience[] }) {
 }
 
 export function ExplorationDeck({ items }: { items: readonly Project[] }) {
-  const { track, stage, progress, active, select } = useSequence(items.length);
+  const rail = useRef<HTMLDivElement>(null);
+  const [active, setActive] = useState(0);
+
+  function select(index: number, instant = false) {
+    const node = rail.current;
+    const card = node?.children[index] as HTMLElement | undefined;
+    if (!node || !card) return;
+    node.scrollTo({
+      left: card.offsetLeft - (node.clientWidth - card.offsetWidth) / 2,
+      behavior: instant || matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+    });
+  }
+
+  useEffect(() => {
+    if (items.length > 2) select(1, true);
+  }, [items.length]);
+
+  function syncSelection() {
+    const node = rail.current;
+    if (!node) return;
+    const center = node.scrollLeft + node.clientWidth / 2;
+    let closest = 0;
+    let distance = Infinity;
+    Array.from(node.children).forEach((child, index) => {
+      const card = child as HTMLElement;
+      const delta = Math.abs(card.offsetLeft + card.offsetWidth / 2 - center);
+      if (delta < distance) { closest = index; distance = delta; }
+    });
+    setActive(closest);
+  }
+
   if (!items.length) return null;
-  return <div className="sequence-track exploration-deck" ref={track} style={{ "--steps": items.length - 1 } as React.CSSProperties}>
-    <div ref={stage} className="sequence-stage">
-      <div className="exploration-window">
-        {items.map((item, index) => {
-          const remaining = Math.min(1, Math.max(0, index - progress));
-          return <article key={item.id} aria-hidden={index !== active} className="exploration-sheet" style={{
-            transform: index ? `translateY(${remaining * 105}%) rotate(${remaining * 4}deg)` : undefined,
-          }}>
-            <ProjectVisual project={item} />
-            <div className="exploration-copy"><p className="eyebrow">{item.category}</p><h4>{item.title}</h4><p>{item.description}</p></div>
-          </article>;
-        })}
-      </div>
-      <div className="deck-toolbar">
-        <Link href={`/projects/${items[active].slug}`}>Explore project ↗</Link>
-        <div className="deck-nav">
-          <button type="button" aria-label="Previous project" disabled={active === 0} onClick={() => select(active - 1)}>←</button>
-          <span aria-live="polite">{active + 1} / {items.length}</span>
-          <button type="button" aria-label="Next project" disabled={active === items.length - 1} onClick={() => select(active + 1)}>→</button>
-        </div>
-      </div>
+  const current = items[active];
+  return <div className="work-carousel" role="region" aria-label="Further explorations carousel"
+    onKeyDown={event => {
+      if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+      event.preventDefault();
+      select(Math.max(0, Math.min(items.length - 1, active + (event.key === "ArrowLeft" ? -1 : 1))));
+    }}>
+    <div className="work-rail" ref={rail} onScroll={syncSelection} tabIndex={0} aria-label="Scroll through projects">
+      {items.map((item, index) => <article key={item.id} className="work-slide">
+        <Link className="work-slide-face" data-side={index < active ? "left" : index > active ? "right" : "center"}
+          href={item.liveDemo ?? `/projects/${item.slug}`} onFocus={() => select(index, true)}>
+          <ProjectVisual project={item} />
+          <div className="work-slide-copy"><p className="eyebrow">{item.category}</p><h4>{item.title}</h4><p>{item.description}</p></div>
+        </Link>
+      </article>)}
     </div>
+    <div className="work-carousel-controls">
+      <div className="work-pagination">{items.map((item, index) => <button key={item.id} aria-label={`Show ${item.title}`} aria-pressed={index === active} onClick={() => select(index)} />)}</div>
+      <div className="work-arrows"><button aria-label="Previous exploration" disabled={active === 0} onClick={() => select(active - 1)}>‹</button><button aria-label="Next exploration" disabled={active === items.length - 1} onClick={() => select(active + 1)}>›</button></div>
+    </div>
+    <Link className="work-story-link" href={`/projects/${current.slug}`}>Explore {current.title} →</Link>
   </div>;
 }

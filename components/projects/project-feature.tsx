@@ -14,7 +14,7 @@ export function ProjectFeature({ project, index, compact = false }: { project: P
 
   return (
     <article className={`system-project ${compact ? "system-project--compact" : "system-project--feature"}`} aria-labelledby={`project-${project.slug}`}>
-      <Link className="system-project-art-link" href={`/projects/${project.slug}`} aria-label={`Explore ${project.title}${sample ? " — sample concept" : ""}`}><div className="project-window-bar" aria-hidden="true"><span className="window-dots"><i /><i /><i /></span><span>{project.title}</span><span>{sample ? "CONCEPT STUDY" : "PROJECT STUDY"} ↗</span></div><ProjectVisual project={project} /><span className="system-project-open" aria-hidden="true"><Arrow /></span></Link>
+      <Link className="system-project-art-link" href={project.liveDemo ?? `/projects/${project.slug}`} aria-label={`${project.liveDemo ? "Visit" : "Explore"} ${project.title}${sample ? " — sample concept" : ""}`}><ProjectVisual project={project} /><span className="system-project-open" aria-hidden="true"><Arrow /></span></Link>
       <div className="system-project-details">
         <span className="project-number">{String(index + 1).padStart(2, "0")}</span>
         <div className="system-project-copy">

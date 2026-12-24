@@ -140,14 +140,14 @@ export const projects: readonly Project[] = [
   ],
   "publicationStatus": "published",
   "visualMode": "software",
-  "featured": true,
+  "featured": false,
   "featuredOrder": 3,
   "year": null,
   "role": null,
   "github": null,
-  "liveDemo": null,
+  "liveDemo": "https://ganpati-steel.vercel.app",
   "image": {
-    "src": "/images/projects/ganpati-steel/view-1.webp",
+    "src": "/images/projects/ganpati-steel/live.jpg",
     "alt": "Ganpati Steel — Homepage",
     "caption": "Homepage",
     "width": 1440,
@@ -197,7 +197,7 @@ export const projects: readonly Project[] = [
   ],
   "publicationStatus": "published",
   "visualMode": "software",
-  "featured": true,
+  "featured": false,
   "featuredOrder": 4,
   "year": null,
   "role": null,
@@ -244,8 +244,8 @@ export const projects: readonly Project[] = [
   "id": "aeris",
   "slug": "aeris",
   "title": "AERIS",
-  "category": "Disaster management · In development",
-  "description": "An environmental intelligence prototype that traces a hazard report from its first observation to human review.",
+  "category": "Environmental intelligence",
+  "description": "Explore synthetic hazard reports across incident review, analytics, and simulation dashboards.",
   "technologies": [
     "React",
     "TypeScript",
@@ -258,15 +258,16 @@ export const projects: readonly Project[] = [
   "year": null,
   "role": null,
   "github": null,
-  "liveDemo": null,
+  "liveDemo": "https://aeris-environmental-demo.vercel.app",
   "image": {
-    "src": "/images/projects/aeris/view-1.webp",
-    "alt": "AERIS — Environmental intelligence homepage",
-    "caption": "Environmental intelligence homepage",
-    "width": 1440,
-    "height": 900
+    "src": "/images/projects/aeris/homepage.jpg",
+    "alt": "AERIS environmental intelligence homepage",
+    "caption": "Public homepage",
+    "width": 1280,
+    "height": 800
   },
   "gallery": [
+    { "src": "/images/projects/aeris/interface.jpg", "alt": "AERIS operational dashboard with synthetic records", "width": 1280, "height": 800, "caption": "The deployed frontend preview" },
     {
       "src": "/images/projects/aeris/view-2.webp",
       "alt": "AERIS — Evidence workflow",
@@ -294,6 +295,40 @@ export const projects: readonly Project[] = [
     "approach": null,
     "outcome": null,
     "challenge": null
+  }
+},
+  {
+  "id": "pepsi-3d",
+  "slug": "pepsi-3d",
+  "title": "Pepsi 3D",
+  "category": "Interactive product design",
+  "publicationStatus": "published",
+  "visualMode": "software",
+  "featured": true,
+  "featuredOrder": 6,
+  "description": "A scroll-driven cola can that rotates, opens, and changes color across five Pepsi varieties.",
+  "technologies": [
+    "React",
+    "Three.js",
+    "GSAP",
+    "TypeScript"
+  ],
+  "year": null,
+  "role": null,
+  "github": null,
+  "liveDemo": "https://pepsi-3d.vercel.app",
+  "image": {
+    "src": "/images/projects/pepsi-3d/homepage.jpg",
+    "alt": "Pepsi 3D product experience in electric blue",
+    "width": 1280,
+    "height": 800
+  },
+  "gallery": [],
+  "caseStudy": {
+    "overview": "An independent product interaction study built around one can and five flavor identities.",
+    "approach": "The flavor selector swaps the printed label and surrounding light. A vector fallback provides the same selection controls on devices without WebGL.",
+    "challenge": null,
+    "outcome": null
   }
 },
   {
@@ -621,6 +656,39 @@ export const projects: readonly Project[] = [
   }
 },
 
+{
+  "id": "thebababean",
+  "slug": "thebababean",
+  "title": "The Baba Bean",
+  "category": "Caf\u00e9 website",
+  "publicationStatus": "published",
+  "visualMode": "software",
+  "featured": true,
+  "featuredOrder": 7,
+  "description": "A visual introduction to the food and coffee at The Baba Bean in Sector 104, Noida.",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "year": null,
+  "role": null,
+  "github": null,
+  "liveDemo": "https://thebababean.vercel.app",
+  "image": {
+    "src": "/images/projects/thebababean/live.jpg",
+    "alt": "Homepage of The Baba Bean caf\u00e9 website",
+    "width": 1440,
+    "height": 900
+  },
+  "gallery": [],
+  "caseStudy": {
+    "overview": "A caf\u00e9 website pairing food photography with typography and motion.",
+    "approach": null,
+    "challenge": null,
+    "outcome": null
+  }
+},
 ];
 
 export const visibleProjects = projects.filter((project) => project.publicationStatus !== "draft");
