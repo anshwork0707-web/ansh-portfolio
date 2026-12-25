@@ -511,10 +511,10 @@ main { overflow: clip; }
 }
 
 @media (max-width: 760px) {
-  :root { --header-height: 74px; }
-  .site-header { position: absolute; }
-  .cinematic-hero .hero-inner { padding-top: 110px; }
-  .projects-index,.certificates-page,.cv-page,.system-case-study,.certificate-detail-page { padding-top: 100px; }
+  :root { --header-height: 16px; }
+  .site-header { display: none; }
+  .cinematic-hero .hero-inner { padding-top: 65px; }
+  .projects-index,.certificates-page,.cv-page,.system-case-study,.certificate-detail-page { padding-top: 30px; }
   .featured-gallery > div { top: var(--header-height); }
   .sequence-stage { top: var(--header-height); max-height: calc(100svh - var(--header-height) - 16px); }
 }
